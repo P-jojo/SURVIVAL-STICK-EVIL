@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {damage,canMove,mirrorSolved} from '../src/systems.js';
+test('shield absorbs damage before health and lethal damage clamps to zero',()=>{const s={health:28,shield:35};damage(s,20);assert.deepEqual(s,{health:28,shield:15});damage(s,30);assert.deepEqual(s,{health:13,shield:0});damage(s,50);assert.equal(s.health,0);});
+test('walls and furniture block traversal, central doorway remains open',()=>{const obs=[{x:3.85,z:-6,w:4.3,d:.3}];assert.equal(canMove(4,-6,obs),false);assert.equal(canMove(0,-6,obs),true);assert.equal(canMove(6,0,obs),false);assert.equal(canMove(0,-67,obs),false);});
+test('mirror requires the correct rotation',()=>{assert.equal(mirrorSolved(1),false);assert.equal(mirrorSolved(2),true);assert.equal(mirrorSolved(6),true);});
