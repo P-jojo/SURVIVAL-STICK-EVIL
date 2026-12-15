@@ -19,6 +19,8 @@ Find the knife and handgun, restore lab power, and escape through the freight el
 
 Use **WASD** to move, the **mouse** to look, **Shift** to sprint, and **E** to interact. **1 / 2** select the knife or handgun, **R** reloads, **F** toggles the flashlight, **M** opens the map, and **Q** uses a medkit. Left-click attacks and right-click aims.
 
+To build a portable Windows executable, run `npm install` and then `npm run build:subject17` from the repository root. The x64 executable is written to `dist/subject17/Stickman-Biohazard-Subject-17-0.1.0-Windows.exe`. The build downloads Electron and packaging tools the first time; the resulting game runs offline.
+
 ## Repository layout
 
 | Path | Contents |
